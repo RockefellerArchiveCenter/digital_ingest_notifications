@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.0.7](https://github.com/RockefellerArchiveCenter/digital_ingest_notifications/compare/v1.0.6...v1.0.7) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([c18dbf2](https://github.com/RockefellerArchiveCenter/digital_ingest_notifications/commit/c18dbf277f9a583aa1eadebf6c4e21f2be8ce2a5))
+* **deps:** Scheduled dependency updates ([c18dbf2](https://github.com/RockefellerArchiveCenter/digital_ingest_notifications/commit/c18dbf277f9a583aa1eadebf6c4e21f2be8ce2a5))
+* **deps:** Scheduled dependency updates ([147b1ba](https://github.com/RockefellerArchiveCenter/digital_ingest_notifications/commit/147b1ba36b6f692a9153f20d301fed18a6f7786f))
+* **deps:** Scheduled dependency updates ([147b1ba](https://github.com/RockefellerArchiveCenter/digital_ingest_notifications/commit/147b1ba36b6f692a9153f20d301fed18a6f7786f))
+* **deps:** Scheduled dependency updates ([559bcbf](https://github.com/RockefellerArchiveCenter/digital_ingest_notifications/commit/559bcbfa78160b1c497d7c53749aef15ece6c26d))
+
 ## [1.0.6](https://github.com/RockefellerArchiveCenter/digital_ingest_notifications/compare/v1.0.5...v1.0.6) (2026-11-02)
 
 
